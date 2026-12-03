@@ -91,7 +91,7 @@ Set aside a few minutes during the workshop introduction to cover some or all of
   Introduce the helpers and co-Instructors and try to provide some details that will encourage learners to refer to them when they need.
   Explain how questions asked by one learner are often shared by others, and that the answers will probably benefit everyone.
 * Explain the value of learning the basics in the workshop to learners who are keen to start using AI tools to generate their code: the foundational mental model that they will acquire by engaging with the workshop will help them make more effective use of AI assistance afterwards.
-* The key takeaways from the Stromberg et al paper make a compelling case for learners not to use AI to help them complete exercises.
+* The key takeaways from the Strömberg et al paper make a compelling case for learners not to use AI to help them complete exercises.
 * Combine this overview of your expectations of learners with a discussion of what they can expect from you in return.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::

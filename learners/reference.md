@@ -168,7 +168,7 @@ title: Reference
     *Mixed-methods study of 703 NAV IT repositories finds Copilot users were more active even before adoption and shows no statistically significant changes in commit-based metrics after adopting the tool.*
 
 <span id="Stromberg2026">Stromberg2026</span>
-:   David Stromberg, Victor Lei, Yanhui Wu:
+:   David Strömberg, Victor Lei, Yanhui Wu:
     "The Generative AI Learning Penalty: Evidence from Chinese Secondary Education."
     *SSRN*,
     <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6868618>.
